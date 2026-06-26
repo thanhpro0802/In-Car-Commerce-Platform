@@ -1,0 +1,1862 @@
+{
+  "version": 8,
+  "sources": {
+    "openmaptiles": {
+      "type": "vector",
+      "tiles": [
+        "http://127.0.0.1:8080/tiles/{z}/{x}/{y}.pbf"
+      ],
+      "minzoom": 0,
+      "maxzoom": 14
+    },
+    "vietnam_islands": {
+      "type": "geojson",
+      "data": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "QĐ. HOÀNG SA\n(VIỆT NAM)",
+              "class": "archipelago"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [112.0, 16.3]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "QĐ. TRƯỜNG SA\n(VIỆT NAM)",
+              "class": "archipelago"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.0, 9.0]
+            }
+          },
+          
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Hoàng Sa",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [111.6167, 16.5333]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Phú Lâm",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [112.3333, 16.8333]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Cây",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [112.2667, 16.9833]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Linh Côn",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [112.7333, 16.6667]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Tri Tôn",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [111.2, 15.7833]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá Bông Bay",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [112.5167, 16.0333]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "bãi đá Bắc",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [111.5, 17.1]
+            }
+          },
+          
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Trường Sa",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [111.9189, 8.6442]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Song Tử Đông",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.35, 11.45]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Thị Tứ",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.2833, 11.05]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Loại Ta",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.35, 10.6667]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Ba Bình",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.3667, 10.3833]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Sinh Tồn",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.3167, 9.8667]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Trường Sa Đông",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [112.35, 8.9333]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Đ. Bình Nguyên",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [115.8333, 10.8167]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá Chữ Thập",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [112.8333, 9.6167]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá Lát",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [111.6667, 8.6667]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá Vành Khăn",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [115.5333, 9.9167]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá Tiên Nữ",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.65, 8.87]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá Núi Le",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.1833, 8.7167]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá Kỳ Vân",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [113.9333, 7.9833]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "bãi Cỏ Mây",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.8833, 9.7333]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "bãi Sa Bin",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [116.5667, 9.7333]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "bãi Suối Ngà",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.8333, 9.2]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "bãi Thám Hiểm",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.6333, 8.1667]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "bãi Đinh Ba",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.6833, 11.5167]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "đá An Lão",
+              "class": "island"
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [114.5833, 11.4333]
+            }
+          }
+        ]
+      },
+      "buffer": 512,
+      "tolerance": 0
+    }
+  },
+  "glyphs": "http://127.0.0.1:8080/fonts/{fontstack}/{range}.pbf",
+  "sprite": "http://127.0.0.1:8080/sprites/sprite",
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#F1F3F4"
+      }
+    },
+    {
+      "id": "landcover-wood",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "landcover",
+      "minzoom": 6,
+      "filter": [
+        "==",
+        "class",
+        "wood"
+      ],
+      "paint": {
+        "fill-color": "#D2F1D2",
+        "fill-opacity": 0.8
+      }
+    },
+    {
+      "id": "landcover-grass",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "landcover",
+      "minzoom": 7,
+      "filter": [
+        "in",
+        "class",
+        "grass",
+        "crop"
+      ],
+      "paint": {
+        "fill-color": "#E2F0D9",
+        "fill-opacity": 0.8
+      }
+    },
+    {
+      "id": "landuse-green",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "landuse",
+      "minzoom": 9,
+      "filter": [
+        "in",
+        "class",
+        "park",
+        "forest",
+        "grass",
+        "cemetery",
+        "recreation_ground"
+      ],
+      "paint": {
+        "fill-color": "#D2F1D2"
+      }
+    },
+    {
+      "id": "landuse-residential",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "landuse",
+      "minzoom": 11,
+      "filter": [
+        "in",
+        "class",
+        "residential",
+        "suburb",
+        "neighbourhood"
+      ],
+      "paint": {
+        "fill-color": "#F4F3F0",
+        "fill-opacity": 0.7
+      }
+    },
+    {
+      "id": "landuse-hospital",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "landuse",
+      "minzoom": 12,
+      "filter": [
+        "==",
+        "class",
+        "hospital"
+      ],
+      "paint": {
+        "fill-color": "#FDEAEB"
+      }
+    },
+    {
+      "id": "landuse-school",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "landuse",
+      "minzoom": 12,
+      "filter": [
+        "in",
+        "class",
+        "school",
+        "university",
+        "college"
+      ],
+      "paint": {
+        "fill-color": "#F0E8F8"
+      }
+    },
+    {
+      "id": "water",
+      "type": "fill",
+      "source": "openmaptiles",
+      "source-layer": "water",
+      "paint": {
+        "fill-color": "#C4E0E5"
+      }
+    },
+    {
+      "id": "minor-roads-casing",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 12,
+      "filter": [
+        "in",
+        "class",
+        "minor",
+        "service",
+        "residential",
+        "path"
+      ],
+      "paint": {
+        "line-color": "#E0E0E0",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          12, 1.0,
+          15, 2.2,
+          18, 6.0
+        ]
+      }
+    },
+    {
+      "id": "minor-roads",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 12,
+      "filter": [
+        "in",
+        "class",
+        "minor",
+        "service",
+        "residential",
+        "path"
+      ],
+      "paint": {
+        "line-color": "#FFFFFF",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          12, 0.5,
+          15, 1.5,
+          18, 4.5
+        ]
+      }
+    },
+    {
+      "id": "secondary-roads-casing",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 9,
+      "filter": [
+        "in",
+        "class",
+        "secondary",
+        "tertiary"
+      ],
+      "paint": {
+        "line-color": "#DCDCDC",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          9, 1.2,
+          12, 2.2,
+          15, 4.0,
+          18, 10.0
+        ]
+      }
+    },
+    {
+      "id": "secondary-roads",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 9,
+      "filter": [
+        "in",
+        "class",
+        "secondary",
+        "tertiary"
+      ],
+      "paint": {
+        "line-color": "#FFFFFF",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          9, 0.6,
+          12, 1.5,
+          15, 3.0,
+          18, 8.0
+        ]
+      }
+    },
+    {
+      "id": "primary-roads-casing",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 7,
+      "filter": [
+        "in",
+        "class",
+        "primary",
+        "trunk"
+      ],
+      "paint": {
+        "line-color": "#E5C158",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          7, 1.2,
+          11, 2.5,
+          14, 5.0,
+          18, 12.0
+        ]
+      }
+    },
+    {
+      "id": "primary-roads",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 7,
+      "filter": [
+        "in",
+        "class",
+        "primary",
+        "trunk"
+      ],
+      "paint": {
+        "line-color": "#FCD663",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          7, 0.6,
+          11, 1.8,
+          14, 3.5,
+          18, 9.0
+        ]
+      }
+    },
+    {
+      "id": "motorway-casing",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 4,
+      "filter": [
+        "==",
+        "class",
+        "motorway"
+      ],
+      "paint": {
+        "line-color": "#E5C158",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          4, 1.0,
+          10, 2.5,
+          14, 6.0,
+          18, 14.0
+        ]
+      }
+    },
+    {
+      "id": "motorway",
+      "type": "line",
+      "source": "openmaptiles",
+      "source-layer": "transportation",
+      "minzoom": 4,
+      "filter": [
+        "==",
+        "class",
+        "motorway"
+      ],
+      "paint": {
+        "line-color": "#FFE082",
+        "line-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          4, 0.5,
+          10, 1.8,
+          14, 4.5,
+          18, 11.0
+        ]
+      }
+    },
+    {
+      "id": "3d-buildings",
+      "type": "fill-extrusion",
+      "source": "openmaptiles",
+      "source-layer": "building",
+      "minzoom": 14.5,
+      "paint": {
+        "fill-extrusion-color": "#E5E3DF",
+        "fill-extrusion-height": [
+          "coalesce",
+          ["get", "render_height"],
+          15
+        ],
+        "fill-extrusion-base": [
+          "coalesce",
+          ["get", "render_min_height"],
+          0
+        ],
+        "fill-extrusion-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 0.0,
+          15.0, 0.85
+        ]
+      }
+    },
+    {
+      "id": "road-labels",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "transportation_name",
+      "minzoom": 13,
+      "layout": {
+        "text-field": "{name}",
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          13, 8.0,
+          16, 11.0
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "symbol-placement": "line",
+        "text-max-angle": 30
+      },
+      "paint": {
+        "text-color": "#4A4A4A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0
+      }
+    },
+    {
+      "id": "poi-backgrounds-tier1-important",
+      "type": "circle",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 13,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "hospital", "fuel", "gas_station", "charging_station", "police"],
+          ["in", "subclass", "airport", "bus", "railway", "fire_station"]
+        ],
+        ["all", ["has", "rank"], ["<=", "rank", 3]]
+      ],
+      "paint": {
+        "circle-color": [
+          "match",
+          ["get", "subclass"],
+          "parking", "#9AA0A6",
+          "airport", "#4285F4",
+          "bus", "#4285F4",
+          "railway", "#4285F4",
+          [
+            "match",
+            ["get", "class"],
+            "fuel", "#EA4335",
+            "gas_station", "#EA4335",
+            "charging_station", "#34A853",
+            "hospital", "#EA4335",
+            "police", "#4285F4",
+            "#9AA0A6"
+          ]
+        ],
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          13, 5.0,
+          16, 8.5,
+          18, 10.0
+        ],
+        "circle-stroke-width": 1.5,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          13, 0.0,
+          13.5, 0.95
+        ]
+      }
+    },
+    {
+      "id": "poi-icons-tier1-important",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 13,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "hospital", "fuel", "gas_station", "charging_station", "police"],
+          ["in", "subclass", "airport", "bus", "railway", "fire_station"]
+        ],
+        ["all", ["has", "rank"], ["<=", "rank", 3]]
+      ],
+      "layout": {
+        "icon-image": [
+          "match",
+          ["get", "subclass"],
+          "fire_station", "fire_station_11",
+          "airport", "airport_11",
+          "bus", "bus_11",
+          "railway", "railway_11",
+          [
+            "match",
+            ["get", "class"],
+            "fuel", "fuel_11",
+            "gas_station", "fuel_11",
+            "charging_station", "car_11",
+            "hospital", "hospital_11",
+            "police", "police_11",
+            "marker_11"
+          ]
+        ],
+        "icon-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          13, 0.5,
+          16, 0.85,
+          18, 1.0
+        ],
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          13, 7.5,
+          16, 9.0,
+          18, 11.0
+        ],
+        "text-offset": [
+          0,
+          1.3
+        ],
+        "text-anchor": "top",
+        "text-max-width": 8
+      },
+      "paint": {
+        "icon-color": "#FFFFFF",
+        "icon-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          13, 0.0,
+          13.5, 1.0
+        ],
+        "text-color": "#222222",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0,
+        "text-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          13.5, 0.0,
+          14.0, 1.0
+        ]
+      }
+    },
+    {
+      "id": "poi-backgrounds-tier1-normal",
+      "type": "circle",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 14.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "hospital", "fuel", "gas_station", "charging_station", "police"],
+          ["in", "subclass", "airport", "bus", "railway", "fire_station"]
+        ],
+        ["any", ["!", ["has", "rank"]], [">", "rank", 3]]
+      ],
+      "paint": {
+        "circle-color": [
+          "match",
+          ["get", "subclass"],
+          "parking", "#9AA0A6",
+          "airport", "#4285F4",
+          "bus", "#4285F4",
+          "railway", "#4285F4",
+          [
+            "match",
+            ["get", "class"],
+            "fuel", "#EA4335",
+            "gas_station", "#EA4335",
+            "charging_station", "#34A853",
+            "hospital", "#EA4335",
+            "police", "#4285F4",
+            "#9AA0A6"
+          ]
+        ],
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 5.0,
+          16.5, 8.5,
+          18, 10.0
+        ],
+        "circle-stroke-width": 1.5,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 0.0,
+          15.0, 0.95
+        ]
+      }
+    },
+    {
+      "id": "poi-icons-tier1-normal",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 14.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "hospital", "fuel", "gas_station", "charging_station", "police"],
+          ["in", "subclass", "airport", "bus", "railway", "fire_station"]
+        ],
+        ["any", ["!", ["has", "rank"]], [">", "rank", 3]]
+      ],
+      "layout": {
+        "icon-image": [
+          "match",
+          ["get", "subclass"],
+          "fire_station", "fire_station_11",
+          "airport", "airport_11",
+          "bus", "bus_11",
+          "railway", "railway_11",
+          [
+            "match",
+            ["get", "class"],
+            "fuel", "fuel_11",
+            "gas_station", "fuel_11",
+            "charging_station", "car_11",
+            "hospital", "hospital_11",
+            "police", "police_11",
+            "marker_11"
+          ]
+        ],
+        "icon-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 0.5,
+          16.5, 0.85,
+          18, 1.0
+        ],
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 7.5,
+          16.5, 9.0,
+          18, 11.0
+        ],
+        "text-offset": [
+          0,
+          1.3
+        ],
+        "text-anchor": "top",
+        "text-max-width": 8
+      },
+      "paint": {
+        "icon-color": "#FFFFFF",
+        "icon-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 0.0,
+          15.0, 1.0
+        ],
+        "text-color": "#222222",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0,
+        "text-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.0, 0.0,
+          15.5, 1.0
+        ]
+      }
+    },
+    {
+      "id": "poi-backgrounds-tier2-important",
+      "type": "circle",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 14.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "bank", "supermarket", "grocery", "shop", "lodging", "hotel", "school", "university", "college", "park", "pharmacy", "post", "library", "museum", "zoo"],
+          ["in", "subclass", "stadium", "playground"]
+        ],
+        ["all", ["has", "rank"], ["<=", "rank", 3]]
+      ],
+      "paint": {
+        "circle-color": [
+          "match",
+          ["get", "subclass"],
+          "playground", "#34A853",
+          "stadium", "#34A853",
+          [
+            "match",
+            ["get", "class"],
+            "lodging", "#AB47BC",
+            "hotel", "#AB47BC",
+            "school", "#4285F4",
+            "university", "#4285F4",
+            "college", "#4285F4",
+            "bank", "#009688",
+            "park", "#34A853",
+            "garden", "#34A853",
+            "shop", "#4285F4",
+            "grocery", "#4285F4",
+            "supermarket", "#4285F4",
+            "pharmacy", "#EA4335",
+            "#9AA0A6"
+          ]
+        ],
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 5.0,
+          16.5, 8.5,
+          18, 10.0
+        ],
+        "circle-stroke-width": 1.5,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 0.0,
+          15.0, 0.95
+        ]
+      }
+    },
+    {
+      "id": "poi-icons-tier2-important",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 14.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "bank", "supermarket", "grocery", "shop", "lodging", "hotel", "school", "university", "college", "park", "pharmacy", "post", "library", "museum", "zoo"],
+          ["in", "subclass", "stadium", "playground"]
+        ],
+        ["all", ["has", "rank"], ["<=", "rank", 3]]
+      ],
+      "layout": {
+        "icon-image": [
+          "match",
+          ["get", "subclass"],
+          "playground", "playground_11",
+          "stadium", "stadium_11",
+          [
+            "match",
+            ["get", "class"],
+            "grocery", "grocery_11",
+            "supermarket", "shop_11",
+            "bank", "bank_11",
+            "library", "library_11",
+            "lodging", "lodging_11",
+            "hotel", "lodging_11",
+            "museum", "museum_11",
+            "park", "park_11",
+            "pharmacy", "pharmacy_11",
+            "post", "post_11",
+            "school", "school_11",
+            "university", "college_11",
+            "zoo", "zoo_11",
+            "marker_11"
+          ]
+        ],
+        "icon-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 0.5,
+          16.5, 0.85,
+          18, 1.0
+        ],
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 7.5,
+          16.5, 9.0,
+          18, 11.0
+        ],
+        "text-offset": [
+          0,
+          1.3
+        ],
+        "text-anchor": "top",
+        "text-max-width": 8
+      },
+      "paint": {
+        "icon-color": "#FFFFFF",
+        "icon-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          14.5, 0.0,
+          15.0, 1.0
+        ],
+        "text-color": "#222222",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0,
+        "text-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.0, 0.0,
+          15.5, 1.0
+        ]
+      }
+    },
+    {
+      "id": "poi-backgrounds-tier2-normal",
+      "type": "circle",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 15.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "bank", "supermarket", "grocery", "shop", "lodging", "hotel", "school", "university", "college", "park", "pharmacy", "post", "library", "museum", "zoo"],
+          ["in", "subclass", "stadium", "playground"]
+        ],
+        ["any", ["!", ["has", "rank"]], [">", "rank", 3]]
+      ],
+      "paint": {
+        "circle-color": [
+          "match",
+          ["get", "subclass"],
+          "playground", "#34A853",
+          "stadium", "#34A853",
+          [
+            "match",
+            ["get", "class"],
+            "lodging", "#AB47BC",
+            "hotel", "#AB47BC",
+            "school", "#4285F4",
+            "university", "#4285F4",
+            "college", "#4285F4",
+            "bank", "#009688",
+            "park", "#34A853",
+            "garden", "#34A853",
+            "shop", "#4285F4",
+            "grocery", "#4285F4",
+            "supermarket", "#4285F4",
+            "pharmacy", "#EA4335",
+            "#9AA0A6"
+          ]
+        ],
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 5.0,
+          17.5, 8.5,
+          19, 10.0
+        ],
+        "circle-stroke-width": 1.5,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 0.0,
+          16.0, 0.95
+        ]
+      }
+    },
+    {
+      "id": "poi-icons-tier2-normal",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 15.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "bank", "supermarket", "grocery", "shop", "lodging", "hotel", "school", "university", "college", "park", "pharmacy", "post", "library", "museum", "zoo"],
+          ["in", "subclass", "stadium", "playground"]
+        ],
+        ["any", ["!", ["has", "rank"]], [">", "rank", 3]]
+      ],
+      "layout": {
+        "icon-image": [
+          "match",
+          ["get", "subclass"],
+          "playground", "playground_11",
+          "stadium", "stadium_11",
+          [
+            "match",
+            ["get", "class"],
+            "grocery", "grocery_11",
+            "supermarket", "shop_11",
+            "bank", "bank_11",
+            "library", "library_11",
+            "lodging", "lodging_11",
+            "hotel", "lodging_11",
+            "museum", "museum_11",
+            "park", "park_11",
+            "pharmacy", "pharmacy_11",
+            "post", "post_11",
+            "school", "school_11",
+            "university", "college_11",
+            "zoo", "zoo_11",
+            "marker_11"
+          ]
+        ],
+        "icon-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 0.5,
+          17.5, 0.85,
+          19, 1.0
+        ],
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 7.5,
+          17.5, 9.0,
+          19, 11.0
+        ],
+        "text-offset": [
+          0,
+          1.3
+        ],
+        "text-anchor": "top",
+        "text-max-width": 8
+      },
+      "paint": {
+        "icon-color": "#FFFFFF",
+        "icon-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 0.0,
+          16.0, 1.0
+        ],
+        "text-color": "#222222",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0,
+        "text-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          16.0, 0.0,
+          16.5, 1.0
+        ]
+      }
+    },
+    {
+      "id": "poi-backgrounds-tier3-important",
+      "type": "circle",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 15.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "cafe", "restaurant", "fast_food", "bar", "cinema"],
+          ["in", "subclass", "bakery", "pub", "cemetery", "dentist", "doctor", "drinking_water", "embassy", "golf", "harbor", "ice_cream", "laundry", "theatre", "toilet", "veterinary", "townhall", "place_of_worship", "parking"]
+        ],
+        ["all", ["has", "rank"], ["<=", "rank", 3]]
+      ],
+      "paint": {
+        "circle-color": [
+          "match",
+          ["get", "subclass"],
+          "pub", "#F9AB00",
+          "bakery", "#F9AB00",
+          "ice_cream", "#F9AB00",
+          "cemetery", "#9AA0A6",
+          "toilet", "#9AA0A6",
+          "place_of_worship", "#9AA0A6",
+          "parking", "#9AA0A6",
+          [
+            "match",
+            ["get", "class"],
+            "cafe", "#F9AB00",
+            "restaurant", "#F9AB00",
+            "fast_food", "#F9AB00",
+            "bar", "#F9AB00",
+            "#9AA0A6"
+          ]
+        ],
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 5.0,
+          17.0, 8.5,
+          19, 10.0
+        ],
+        "circle-stroke-width": 1.5,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 0.0,
+          16.0, 0.95
+        ]
+      }
+    },
+    {
+      "id": "poi-icons-tier3-important",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 15.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "cafe", "restaurant", "fast_food", "bar", "cinema"],
+          ["in", "subclass", "bakery", "pub", "cemetery", "dentist", "doctor", "drinking_water", "embassy", "golf", "harbor", "ice_cream", "laundry", "theatre", "toilet", "veterinary", "townhall", "place_of_worship", "parking"]
+        ],
+        ["all", ["has", "rank"], ["<=", "rank", 3]]
+      ],
+      "layout": {
+        "icon-image": [
+          "match",
+          ["get", "subclass"],
+          "bakery", "bakery_11",
+          "pub", "beer_11",
+          "cemetery", "cemetery_11",
+          "dentist", "dentist_11",
+          "doctor", "doctor_11",
+          "drinking_water", "drinking_water_11",
+          "embassy", "embassy_11",
+          "golf", "golf_11",
+          "harbor", "harbor_11",
+          "ice_cream", "ice_cream_11",
+          "laundry", "laundry_11",
+          "theatre", "theatre_11",
+          "toilet", "toilet_11",
+          "veterinary", "veterinary_11",
+          "townhall", "town_hall_11",
+          "place_of_worship", "place_of_worship_11",
+          "parking", "parking_11",
+          [
+            "match",
+            ["get", "class"],
+            "cafe", "cafe_11",
+            "fast_food", "fast_food_11",
+            "restaurant", "restaurant_11",
+            "bar", "bar_11",
+            "cinema", "cinema_11",
+            "marker_11"
+          ]
+        ],
+        "icon-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 0.5,
+          17.0, 0.85,
+          19, 1.0
+        ],
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 7.5,
+          17.0, 9.0,
+          19, 11.0
+        ],
+        "text-offset": [
+          0,
+          1.3
+        ],
+        "text-anchor": "top",
+        "text-max-width": 8
+      },
+      "paint": {
+        "icon-color": "#FFFFFF",
+        "icon-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          15.5, 0.0,
+          16.0, 1.0
+        ],
+        "text-color": "#222222",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0,
+        "text-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          16.0, 0.0,
+          16.5, 1.0
+        ]
+      }
+    },
+    {
+      "id": "poi-backgrounds-tier3-normal",
+      "type": "circle",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 16.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "cafe", "restaurant", "fast_food", "bar", "cinema"],
+          ["in", "subclass", "bakery", "pub", "cemetery", "dentist", "doctor", "drinking_water", "embassy", "golf", "harbor", "ice_cream", "laundry", "theatre", "toilet", "veterinary", "townhall", "place_of_worship", "parking"]
+        ],
+        ["any", ["!", ["has", "rank"]], [">", "rank", 3]]
+      ],
+      "paint": {
+        "circle-color": [
+          "match",
+          ["get", "subclass"],
+          "pub", "#F9AB00",
+          "bakery", "#F9AB00",
+          "ice_cream", "#F9AB00",
+          "cemetery", "#9AA0A6",
+          "toilet", "#9AA0A6",
+          "place_of_worship", "#9AA0A6",
+          "parking", "#9AA0A6",
+          [
+            "match",
+            ["get", "class"],
+            "cafe", "#F9AB00",
+            "restaurant", "#F9AB00",
+            "fast_food", "#F9AB00",
+            "bar", "#F9AB00",
+            "#9AA0A6"
+          ]
+        ],
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          16.5, 5.0,
+          18.0, 8.5,
+          20, 10.0
+        ],
+        "circle-stroke-width": 1.5,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          16.5, 0.0,
+          17.0, 0.95
+        ]
+      }
+    },
+    {
+      "id": "poi-icons-tier3-normal",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "poi",
+      "minzoom": 16.5,
+      "filter": [
+        "all",
+        ["has", "name"],
+        [
+          "any",
+          ["in", "class", "cafe", "restaurant", "fast_food", "bar", "cinema"],
+          ["in", "subclass", "bakery", "pub", "cemetery", "dentist", "doctor", "drinking_water", "embassy", "golf", "harbor", "ice_cream", "laundry", "theatre", "toilet", "veterinary", "townhall", "place_of_worship", "parking"]
+        ],
+        ["any", ["!", ["has", "rank"]], [">", "rank", 3]]
+      ],
+      "layout": {
+        "icon-image": [
+          "match",
+          ["get", "subclass"],
+          "bakery", "bakery_11",
+          "pub", "beer_11",
+          "cemetery", "cemetery_11",
+          "dentist", "dentist_11",
+          "doctor", "doctor_11",
+          "drinking_water", "drinking_water_11",
+          "embassy", "embassy_11",
+          "golf", "golf_11",
+          "harbor", "harbor_11",
+          "ice_cream", "ice_cream_11",
+          "laundry", "laundry_11",
+          "theatre", "theatre_11",
+          "toilet", "toilet_11",
+          "veterinary", "veterinary_11",
+          "townhall", "town_hall_11",
+          "place_of_worship", "place_of_worship_11",
+          "parking", "parking_11",
+          [
+            "match",
+            ["get", "class"],
+            "cafe", "cafe_11",
+            "fast_food", "fast_food_11",
+            "restaurant", "restaurant_11",
+            "bar", "bar_11",
+            "cinema", "cinema_11",
+            "marker_11"
+          ]
+        ],
+        "icon-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          16.5, 0.5,
+          18.0, 0.85,
+          20, 1.0
+        ],
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          16.5, 7.5,
+          18.0, 9.0,
+          20, 11.0
+        ],
+        "text-offset": [
+          0,
+          1.3
+        ],
+        "text-anchor": "top",
+        "text-max-width": 8
+      },
+      "paint": {
+        "icon-color": "#FFFFFF",
+        "icon-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          16.5, 0.0,
+          17.0, 1.0
+        ],
+        "text-color": "#222222",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0,
+        "text-opacity": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          17.0, 0.0,
+          17.5, 1.0
+        ]
+      }
+    },
+    {
+      "id": "place-country",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "place",
+      "minzoom": 0,
+      "maxzoom": 8,
+      "filter": [
+        "==",
+        "class",
+        "country"
+      ],
+      "layout": {
+        "text-field": "{name}",
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          2, 10,
+          6, 17
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-max-width": 8
+      },
+      "paint": {
+        "text-color": "#3C4043",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.5
+      }
+    },
+    {
+      "id": "place-state",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "place",
+      "minzoom": 3,
+      "maxzoom": 10,
+      "filter": [
+        "==",
+        "class",
+        "state"
+      ],
+      "layout": {
+        "text-field": "{name}",
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          4, 10,
+          8, 14
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-max-width": 8
+      },
+      "paint": {
+        "text-color": "#5F6368",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0
+      }
+    },
+    {
+      "id": "place-city",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "place",
+      "minzoom": 5,
+      "maxzoom": 12,
+      "filter": [
+        "==",
+        "class",
+        "city"
+      ],
+      "layout": {
+        "text-field": "{name}",
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          6, 10,
+          10, 15
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-max-width": 8
+      },
+      "paint": {
+        "text-color": "#202124",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0
+      }
+    },
+    {
+      "id": "place-town",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "place",
+      "minzoom": 9,
+      "maxzoom": 15,
+      "filter": [
+        "==",
+        "class",
+        "town"
+      ],
+      "layout": {
+        "text-field": "{name}",
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          9, 9,
+          13, 13
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-max-width": 8
+      },
+      "paint": {
+        "text-color": "#3C4043",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0
+      }
+    },
+    {
+      "id": "place-village-suburb",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "place",
+      "minzoom": 12,
+      "maxzoom": 18,
+      "filter": [
+        "in",
+        "class",
+        "village",
+        "suburb",
+        "neighbourhood"
+      ],
+      "layout": {
+        "text-field": "{name}",
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          12, 9,
+          15, 12
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-max-width": 8
+      },
+      "paint": {
+        "text-color": "#5F6368",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0
+      }
+    },
+    {
+      "id": "vietnam-archipelago-labels",
+      "type": "symbol",
+      "source": "vietnam_islands",
+      "minzoom": 3,
+      "filter": [
+        "==",
+        "class",
+        "archipelago"
+      ],
+      "layout": {
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          3, 11,
+          8, 15
+        ],
+        "text-max-width": 15
+      },
+      "paint": {
+        "text-color": "#B71C1C",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.5
+      }
+    },
+    {
+      "id": "vietnam-island-landmass",
+      "type": "circle",
+      "source": "vietnam_islands",
+      "minzoom": 6.5,
+      "filter": [
+        "==",
+        "class",
+        "island"
+      ],
+      "paint": {
+        "circle-color": "#EADBB6",
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          6.5, 4.0,
+          10, 8.0,
+          14, 25.0,
+          18, 120.0
+        ],
+        "circle-opacity": 0.95,
+        "circle-stroke-color": "#D2C5A3",
+        "circle-stroke-width": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          6.5, 0.5,
+          14, 2.0
+        ]
+      }
+    },
+    {
+      "id": "vietnam-island-dots",
+      "type": "circle",
+      "source": "vietnam_islands",
+      "minzoom": 6.5,
+      "filter": [
+        "==",
+        "class",
+        "island"
+      ],
+      "paint": {
+        "circle-color": "#EA4335",
+        "circle-radius": 3.5,
+        "circle-stroke-width": 1,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": 0.9
+      }
+    },
+    {
+      "id": "vietnam-island-labels",
+      "type": "symbol",
+      "source": "vietnam_islands",
+      "minzoom": 6.5,
+      "filter": [
+        "==",
+        "class",
+        "island"
+      ],
+      "layout": {
+        "text-field": "{name}",
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 9.5,
+        "text-offset": [0, 1.0],
+        "text-anchor": "top",
+        "text-max-width": 10
+      },
+      "paint": {
+        "text-color": "#B71C1C",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 2.0
+      }
+    }
+  ]
+}
